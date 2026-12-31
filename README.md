@@ -5,7 +5,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:007CF0&height=220&section=header&text=Siddharth%20Duttagupta&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
 
 <!-- QUOTE-START -->
-<i>"Today is plenty; right now is enough. Tomorrow will come in good time. Until it does, live the depth of now." — Ralph Marston</i>
+<i>"The happiest people in the world are those who feel absolutely terrific about themselves." — Brian Tracy</i>
 <!-- QUOTE-END -->
 
 <h2>⚡ AI Engineer | Full Stack Developer | Builder</h2>
